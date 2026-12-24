@@ -150,9 +150,7 @@ To try a page, you need one account connected in AI Wallet, either in a desktop 
 
 ## Quickstart with React
 
-> **Try it in your browser first - no local setup needed:** [Open the bookshop demo in StackBlitz](https://stackblitz.com/github/tensorpass/aiconnect/tree/main/examples/web-components?file=index.html). It runs the AI chat in your browser, so you can try AI Connect before installing anything.
->
-> **What you need:** a browser and an AI account connected in AI Wallet (or the TensorPass app) - ChatGPT, Claude, Gemini, Grok, OpenRouter, an API key, or TensorPass's own plan. The browser demo needs no local dev setup. To follow the local steps below instead, you need Node.js, npm, Vite, and React 19.
+To see a chat before you install anything, open the [bookshop example in StackBlitz](https://stackblitz.com/github/tensorpass/aiconnect/tree/main/examples/web-components?file=index.html) and open its preview in its own tab, where AI Wallet works. The example uses the Web Components.
 
 The React quickstart adds an AI chat to your app in two files. Wrap the app in the provider once, with a client built with [the site key](#the-site-key) from `.env.local`:
 
